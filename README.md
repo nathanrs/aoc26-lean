@@ -1,1 +1,1 @@
-# aoc26-lean
+# aoc26
